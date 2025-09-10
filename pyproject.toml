@@ -1,0 +1,34 @@
+[project]
+name = "loan_eligibility"
+version = "0.1.0"
+description = "End-to-end ML system for loan eligibility classification"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = [
+    "pandas",
+    "scikit-learn",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "flask",
+    "supabase",
+    "scipy",
+    "pyyaml",
+    "joblib",
+    "sqlalchemy",
+"python-dotenv",
+"psycopg2",
+"deepchecks",
+"plotly"
+
+
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
