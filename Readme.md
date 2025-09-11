@@ -37,8 +37,8 @@ An end-to-end Machine Learning pipeline that predicts whether a loan should be a
 ```
 
 # 🚀 Key Highlights
-✨ Automated data preprocessing & feature engineering
-✨ Multiple model training (Random Forest, XGBoost)
-✨ Drift detection & monitoring for robust deployment
-✨ REST API for real-time predictions
-✨ Dockerized setup for portability
+-✨ Automated data preprocessing & feature engineering
+-✨ Multiple model training (Random Forest, XGBoost)
+-✨ Drift detection & monitoring for robust deployment
+-✨ REST API for real-time predictions
+-✨ Dockerized setup for portability
