@@ -1,15 +1,19 @@
-#🏦 Loan Eligibility Prediction System
-An end-to-end Machine Learning pipeline that predicts whether a loan should be approved or rejected based on customer data.
+# 🏦 Loan Eligibility Prediction System  
+An end-to-end Machine Learning pipeline that predicts whether a loan should be approved or rejected based on customer data.  
 
-#⚙️ Tech Stack#
-🐍 Python 3.10+
-📊 scikit-learn, XGBoost, Random Forest
-🗄️ PostgreSQL (Supabase) + SQLAlchemy
-🌐 Flask (REST API)
-📉 Deepchecks (drift detection & monitoring)
-🐳 Docker (containerized deployment)
+---
 
-# 🔧 Project Structure 
+## ⚙️ Tech Stack  
+- 🐍 Python 3.10+  
+- 📊 scikit-learn, XGBoost, Random Forest  
+- 🗄️ PostgreSQL (Supabase) + SQLAlchemy  
+- 🌐 Flask (REST API)  
+- 📉 Deepchecks (drift detection & monitoring)  
+- 🐳 Docker (containerized deployment)  
+
+---
+
+## 🔧 Project Structure  
 
 ```text
 📁 project-root/
@@ -30,10 +34,9 @@ An end-to-end Machine Learning pipeline that predicts whether a loan should be a
 ├── requirements.txt    # Dependencies
 ├── Dockerfile          # Container setup
 └── README.md
-
 ```
 
-#🚀 Key Highlights
+# 🚀 Key Highlights
 ✨ Automated data preprocessing & feature engineering
 ✨ Multiple model training (Random Forest, XGBoost)
 ✨ Drift detection & monitoring for robust deployment
