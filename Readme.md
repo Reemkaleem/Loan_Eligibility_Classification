@@ -1,52 +1,45 @@
-🏦 Loan Eligibility Prediction System
-An end-to-end ML pipeline that predicts whether a loan should be approved or rejected using customer data.
+#🏦 Loan Eligibility Prediction System#
+An end-to-end Machine Learning pipeline that predicts whether a loan should be approved or rejected based on customer data.
 
-📊 Tech Stack
-Python 3.10+
+#⚙️ Tech Stack#
+🐍 Python 3.10+
 
-Flask (REST API)
+📊 scikit-learn, XGBoost, Random Forest
 
-PostgreSQL (Supabase)
+🗄️ PostgreSQL (Supabase) + SQLAlchemy
 
-SQLAlchemy (DB connection)
+🌐 Flask (REST API)
 
-scikit-learn, XGBoost, RandomForest (modeling)
+📉 Deepchecks (drift detection & monitoring)
 
-Deepchecks (drift & data quality)
+🐳 Docker (containerized deployment)
 
-Docker (containerization)
+## 🔧 Project Structure  
 
-🔧 Project Structure
-
-project-root/
+```text
+📁 project-root/
 │
-├── data/               ← Raw data (CSV / SQL dump)
-├── notebook/           ← EDA + model experimentation
-├── src/                ← Core source code
-│   └── loan_eligibility/
-│       ├── config/     ← Configs & paths
-│       ├── data/       ← Database integration
-│       ├── model/      ← Training & evaluation
-│       ├── pipeline/   ← End-to-end pipeline script
-│       ├── preprocess/ ← Feature engineering & scaling
-│       ├── reporting/  ← Drift checks & reports
-│       ├── utils/      ← Helper functions
-│       └── app.py      ← Flask API
+├── data/               # Raw data (CSV/SQL dump)
+├── notebook/           # EDA + model experimentation
+├── src/loan_eligibility/
+│   ├── config/         # Configs & paths
+│   ├── data/           # Database integration
+│   ├── model/          # Training & evaluation
+│   ├── pipeline/       # End-to-end pipeline
+│   ├── preprocess/     # Feature engineering & scaling
+│   ├── reporting/      # Drift checks & reports
+│   ├── utils/          # Helper functions
+│   └── app.py          # Flask API
 │
-├── artifacts/          ← Models, logs, reports
-├── requirements.txt    ← Dependencies
-├── Dockerfile          ← Container setup
+├── artifacts/          # Models, logs, reports
+├── requirements.txt    # Dependencies
+├── Dockerfile          # Container setup
 └── README.md
 
 
-
-🚀 Key Highlights
-Full data preprocessing + feature engineering
-
-Random Forest & XGBoost model training
-
-Drift detection for monitoring performance
-
-REST API to serve predictions
-
-Docker-ready deployment
+#🚀 Key Highlights#
+✨ Automated data preprocessing & feature engineering
+✨ Multiple model training (Random Forest, XGBoost)
+✨ Drift detection & monitoring for robust deployment
+✨ REST API for real-time predictions
+✨ Dockerized setup for portability
