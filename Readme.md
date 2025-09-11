@@ -17,8 +17,7 @@ Deepchecks (drift & data quality)
 Docker (containerization)
 
 🔧 Project Structure
-text
-Copy code
+
 project-root/
 │
 ├── data/               ← Raw data (CSV / SQL dump)
@@ -38,6 +37,7 @@ project-root/
 ├── requirements.txt    ← Dependencies
 ├── Dockerfile          ← Container setup
 └── README.md
+
 
 
 🚀 Key Highlights
