@@ -32,6 +32,7 @@ An end-to-end Machine Learning pipeline that predicts whether a loan should be a
 └── README.md
 
 ```
+
 #🚀 Key Highlights#
 ✨ Automated data preprocessing & feature engineering
 ✨ Multiple model training (Random Forest, XGBoost)
