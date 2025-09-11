@@ -9,7 +9,7 @@ An end-to-end Machine Learning pipeline that predicts whether a loan should be a
 📉 Deepchecks (drift detection & monitoring)
 🐳 Docker (containerized deployment)
 
-# 🔧 Project Structure#
+# 🔧 Project Structure 
 
 ```text
 📁 project-root/
