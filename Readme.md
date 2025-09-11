@@ -3,18 +3,13 @@ An end-to-end Machine Learning pipeline that predicts whether a loan should be a
 
 #⚙️ Tech Stack#
 🐍 Python 3.10+
-
 📊 scikit-learn, XGBoost, Random Forest
-
 🗄️ PostgreSQL (Supabase) + SQLAlchemy
-
 🌐 Flask (REST API)
-
 📉 Deepchecks (drift detection & monitoring)
-
 🐳 Docker (containerized deployment)
 
-## 🔧 Project Structure  
+# 🔧 Project Structure#
 
 ```text
 📁 project-root/
@@ -36,7 +31,7 @@ An end-to-end Machine Learning pipeline that predicts whether a loan should be a
 ├── Dockerfile          # Container setup
 └── README.md
 
-
+```
 #🚀 Key Highlights#
 ✨ Automated data preprocessing & feature engineering
 ✨ Multiple model training (Random Forest, XGBoost)
