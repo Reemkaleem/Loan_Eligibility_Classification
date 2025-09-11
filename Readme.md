@@ -1,4 +1,4 @@
-#🏦 Loan Eligibility Prediction System#
+#🏦 Loan Eligibility Prediction System
 An end-to-end Machine Learning pipeline that predicts whether a loan should be approved or rejected based on customer data.
 
 #⚙️ Tech Stack#
@@ -33,7 +33,7 @@ An end-to-end Machine Learning pipeline that predicts whether a loan should be a
 
 ```
 
-#🚀 Key Highlights#
+#🚀 Key Highlights
 ✨ Automated data preprocessing & feature engineering
 ✨ Multiple model training (Random Forest, XGBoost)
 ✨ Drift detection & monitoring for robust deployment
